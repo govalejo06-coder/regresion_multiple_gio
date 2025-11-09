@@ -1,0 +1,17 @@
+body {
+    background-color: #1e293b; /* Slate background */
+    color: #ffffff; /* White text */
+    font-family: Arial, sans-serif; /* Custom font */
+}
+
+h1 {
+    color: #00bcd4; /* Title color */
+}
+
+.btn {
+    background-color: #00bcd4;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
